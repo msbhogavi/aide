@@ -1,0 +1,30 @@
+{
+  "name": "@steward/engine",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "tsx tests/eval-mode-routing.ts && tsx tests/eval-read-only.ts",
+    "test:ci": "tsc -p tsconfig.test.json && node dist-test/tests/eval-mode-routing.js && node dist-test/tests/eval-read-only.js && rm -rf dist-test"
+  },
+  "dependencies": {
+    "@steward/shared": "*",
+    "better-sqlite3": "^11.0.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.7.0"
+  }
+}

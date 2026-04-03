@@ -1,0 +1,1 @@
+{"root":["./src/index.ts","./src/commands/run.ts","./src/output/spinner.ts","./src/output/terminal.ts"],"version":"5.9.3"}

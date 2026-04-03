@@ -1,0 +1,21 @@
+{
+  "name": "steward",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "steward": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node ./dist/index.js"
+  },
+  "dependencies": {
+    "@steward/engine": "*",
+    "@steward/shared": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}

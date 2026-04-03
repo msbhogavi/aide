@@ -1,0 +1,11 @@
+{
+  "name": "no-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node dist/server.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0"
+  }
+}

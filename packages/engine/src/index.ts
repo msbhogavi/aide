@@ -1,0 +1,11 @@
+export { runTask } from './task/task-manager.js';
+export { classifyTaskMode } from './task/mode-router.js';
+export type { ModeClassification, SignalCounts } from './task/mode-router.js';
+export { scanRepo } from './repo/scanner.js';
+export { buildReadOnlyContext, generateReadOnlyResponse, containsModificationLanguage, extractCitedPaths, reconcileCitations, redactHallucinatedPaths, ReadOnlyUntrustedError } from './read-only/responder.js';
+export type { ReadOnlyContext, ReconciliationResult } from './read-only/responder.js';
+export { createWorktree, removeWorktree, resetToCommit, getDiffRange, getChangedFilesRange } from './git/worktree.js';
+export { runChecks, overallStatus } from './verify/runner.js';
+export { invokeCapability, getInvocationLog, getInvocationLogForTask, clearInvocationLog } from './capability/invoker.js';
+export { getCapability, allCapabilities } from './capability/registry.js';
+export type { CapabilityName, ApprovalClass, TaskPhase, CapabilityDefinition, CapabilityInvocation, InvocationContext } from './capability/types.js';
